@@ -1,0 +1,13 @@
+# Gradle
+**/.gradle/
+**/.gradle-bootstrap/
+**/build/
+
+# IDE
+**/.idea/
+**/*.iml
+**/.vscode/
+
+# Environment secrets
+**/.env
+bai-4-restaurant-service/runner-work/
